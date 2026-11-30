@@ -3,7 +3,7 @@ Windows x64 绿色版请到 Releases 下载。
 
 ## Qt 6.11.2 Corresponding Source
 
-oneOff Windows x64 动态使用 Qt 6.11.2。以下是与此 Qt 构建对应的官方源码，可免费下载。
+oneOff Windows x64 动态使用 Qt 6.11.2。以下是与此 Qt 构建对应的官方源码。
 
 | 模块 | 下载 | SHA-256 |
 | --- | --- | --- |
