@@ -1,4 +1,7 @@
 # oneOff Windows
+
+💬 **QQ 交流群：1136792652**
+
 Windows x64 绿色版请到 Releases 下载。
 
 ## Qt 6.11.2 Corresponding Source
