@@ -2,7 +2,7 @@
 
 💬 **QQ 交流群：1136792652**
 
-Windows x64 绿色版请到 Releases 下载。
+Windows x64 绿色版请到 Releases 下载。（建议使用win11，win10下会有部分兼容问题）
 
 ## Qt 6.11.2 Corresponding Source
 
