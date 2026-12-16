@@ -1,8 +1,10 @@
 # oneOff Windows
 
-💬 **QQ 交流群：1136792652**
+## 🐧 官方 QQ 交流群
 
-Windows x64 绿色版请到 Releases 下载。（建议使用win11，win10下会有部分兼容问题）
+[![点击加入](https://img.shields.io/badge/点击加入-1136792652-12B7F5?style=for-the-badge&logo=qq&logoColor=white)](https://qm.qq.com/q/kmw4qOZYac)
+
+Windows x64 绿色版请到 Releases 下载。（建议使用win11，win11体验更好）
 
 ## Qt 6.11.2 Corresponding Source
 
