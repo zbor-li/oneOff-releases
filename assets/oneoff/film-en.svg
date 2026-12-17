@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="40" viewBox="0 0 143 40">
+  <title>Watch demo</title>
+  <rect x=".5" y=".5" width="142" height="39" rx="10" fill="#23344b" stroke="#40536c"/>
+  <g transform="translate(15 10)" fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8.25"/><path fill="#fff" stroke="none" d="M8 5.9v8.2l6.3-4.1z"/></g>
+  <text x="44" y="25.25" fill="white" font-family="Segoe UI,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="14" font-weight="600">Watch demo</text>
+</svg>
