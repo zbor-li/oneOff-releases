@@ -8,7 +8,6 @@
   <a href="https://www.bilibili.com/video/BV1jHmdzpEaY/"><img src="assets/oneoff/tutorial.svg" alt="在 B 站看贴边栏教程" height="40"></a>
 </p>
 
-<p align="center"><strong>全功能免费试用 14 天</strong>，到期后需激活才能继续使用。</p>
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a>　｜　<a href="https://qm.qq.com/q/kmw4qOZYac">加入官方 QQ 群 1136792652</a></p>
 
