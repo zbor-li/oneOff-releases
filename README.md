@@ -41,7 +41,9 @@ oneOff 是一款 Windows 窗口管理与桌面美化工具。用贴边栏给窗�
 
 **键盘也能切。** 按住 <kbd>Alt</kbd>，按 <kbd>1</kbd> 打开[全局快捷显示](https://www.bilibili.com/video/BV14rCkz4Ek1/?t=10)，按 <kbd>4</kbd> 只看窗口组。要在当前组里找窗口，试试[组内快捷显示](https://www.bilibili.com/video/BV14rCkz4Ek1/?t=26)。以上均为默认快捷键，可在设置中修改。
 
-[![快捷显示栏的选中框在应用和窗口组之间移动](assets/oneoff/switcher.gif)](https://www.bilibili.com/video/BV14rCkz4Ek1/?t=10)
+[![快捷显示栏的选中框在应用和窗口组之间移动](assets/oneoff/switcher.gif)](https://www.bilibili.com/video/BV1gaUjzKEvX/)
+
+[教程 02 · 快捷显示与窗口切换（1 分 54 秒）](https://www.bilibili.com/video/BV1gaUjzKEvX/)　从浏览器切回开发组，松开 <kbd>Alt</kbd> 就能在选中的终端里输入。
 
 **把窗口送到另一个桌面。** 在设置里搜索「多工作桌面模式」，选择「跨桌面模式」。鼠标停在贴边栏的窗口图标上，滚动滚轮即可[把这个窗口移到另一个工作桌面](https://www.bilibili.com/video/BV1jHmdzpEaY/?t=102)。不同桌面的窗口也能[编入同一组](https://www.bilibili.com/video/BV1jHmdzpEaY/?t=107)。
 
@@ -88,3 +90,5 @@ oneOff Windows x64 动态使用 Qt 6.11.2。以下是与此 Qt 构建对应的�
 | qttranslations | [下载](https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qttranslations-everywhere-src-6.11.2.tar.xz) | `021684c1a7937a9fabc3b056a6698ad5978794caf9ac190fd6cc11399e67c014` |
 
 许可证和第三方声明见发行包内的 `licenses`。构建选项见 `licenses/Qt/BuildOptions.txt`，库替换步骤见 `licenses/NOTICE.zh-CN.txt`。
+
+[![AppWK](https://appwk.cn/badges/badge-flat-dark.svg)](https://appwk.cn)　正在申请收录
