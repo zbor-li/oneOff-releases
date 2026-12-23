@@ -3,9 +3,10 @@
 <p align="center"><strong>把窗口按任务分组，一键切回刚才的布局。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/zbor-li/oneOff-releases/releases"><img src="assets/oneoff/download.svg" alt="下载 Windows x64 绿色版" height="40"></a>&nbsp;
-  <a href="https://www.bilibili.com/video/BV14rCkz4Ek1/"><img src="assets/oneoff/film.svg" alt="在 B 站看宣传片" height="40"></a>&nbsp;
-  <a href="https://www.bilibili.com/video/BV1jHmdzpEaY/"><img src="assets/oneoff/tutorial.svg" alt="在 B 站看贴边栏教程" height="40"></a>
+  <a href="https://github.com/zbor-li/oneOff-releases/releases"><img src="assets/oneoff/download.svg" alt="下载 Windows x64 绿色版" height="40" align="absmiddle"></a>&nbsp;
+  <a href="https://www.bilibili.com/video/BV14rCkz4Ek1/"><img src="assets/oneoff/film.svg" alt="在 B 站看宣传片" height="40" align="absmiddle"></a>&nbsp;
+  <a href="https://www.bilibili.com/video/BV1jHmdzpEaY/"><img src="assets/oneoff/tutorial.svg" alt="在 B 站看贴边栏教程" height="40" align="absmiddle"></a>&nbsp;
+  <a href="https://appwk.cn"><img src="https://appwk.cn/badges/featured-dark.svg" alt="Featured on AppWK" height="40" align="absmiddle"></a>&nbsp;正在申请收录
 </p>
 
 
@@ -90,5 +91,3 @@ oneOff Windows x64 动态使用 Qt 6.11.2。以下是与此 Qt 构建对应的�
 | qttranslations | [下载](https://download.qt.io/archive/qt/6.11/6.11.2/submodules/qttranslations-everywhere-src-6.11.2.tar.xz) | `021684c1a7937a9fabc3b056a6698ad5978794caf9ac190fd6cc11399e67c014` |
 
 许可证和第三方声明见发行包内的 `licenses`。构建选项见 `licenses/Qt/BuildOptions.txt`，库替换步骤见 `licenses/NOTICE.zh-CN.txt`。
-
-[![AppWK](https://appwk.cn/badges/badge-flat-dark.svg)](https://appwk.cn)　正在申请收录
