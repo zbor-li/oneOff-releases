@@ -6,7 +6,7 @@
   <a href="https://github.com/zbor-li/oneOff-releases/releases"><img src="assets/oneoff/download.svg" alt="下载 Windows x64 绿色版" height="40" align="absmiddle"></a>&nbsp;
   <a href="https://www.bilibili.com/video/BV14rCkz4Ek1/"><img src="assets/oneoff/film.svg" alt="在 B 站看宣传片" height="40" align="absmiddle"></a>&nbsp;
   <a href="https://www.bilibili.com/video/BV1jHmdzpEaY/"><img src="assets/oneoff/tutorial.svg" alt="在 B 站看贴边栏教程" height="40" align="absmiddle"></a>&nbsp;
-  <a href="https://appwk.cn"><img src="https://appwk.cn/badges/featured-dark.svg" alt="Featured on AppWK" height="40" align="absmiddle"></a>&nbsp;正在申请收录
+  <a href="https://appwk.cn"><img src="https://appwk.cn/badges/featured-dark.svg" alt="Featured on AppWK" height="40" align="absmiddle"></a>&nbsp;
 </p>
 
 
